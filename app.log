@@ -1,0 +1,29 @@
+2025-08-27 19:28:05,778 - __main__ - INFO - Starting Shop POS System initialization
+2025-08-27 19:28:05,779 - __main__ - INFO - Initializing database...
+2025-08-27 19:28:05,779 - core.database - INFO - Database doesn't exist. Creating new database...
+2025-08-27 19:28:05,851 - core.database - INFO - Database initialized successfully
+2025-08-27 19:28:05,852 - __main__ - INFO - Database initialized successfully
+2025-08-27 19:28:05,854 - __main__ - INFO - Starting GUI application
+2025-08-27 19:28:08,151 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:28:08,152 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:28:08,153 - ui.app - INFO - Showed view: dashboard
+2025-08-27 19:28:08,153 - ui.app - INFO - Starting Shop POS application
+2025-08-27 19:28:37,699 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:28:39,011 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:28:39,012 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:28:39,012 - ui.app - INFO - Showed view: dashboard
+2025-08-27 19:28:40,342 - ui.app - INFO - Showed view: sales
+2025-08-27 19:28:47,181 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:28:47,182 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:28:47,183 - ui.app - INFO - Showed view: dashboard
+2025-08-27 19:28:52,503 - ui.app - INFO - Showed view: sales
+2025-08-27 19:28:55,079 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:28:55,080 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:28:55,080 - ui.app - INFO - Showed view: dashboard
+2025-08-27 19:28:57,730 - ui.app - INFO - Showed view: sales
+2025-08-27 19:28:59,044 - ui.app - INFO - Sales history menu clicked
+2025-08-27 19:29:00,059 - ui.app - INFO - Today's summary menu clicked
+2025-08-27 19:29:05,676 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:29:05,678 - ui.views_dashboard - INFO - Dashboard stats refreshed successfully
+2025-08-27 19:29:05,678 - ui.app - INFO - Showed view: dashboard
+2025-08-27 19:29:28,027 - __main__ - INFO - Application interrupted by user

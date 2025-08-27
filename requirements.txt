@@ -1,0 +1,15 @@
+# Shop POS System - Python Dependencies
+
+# ESC/POS Thermal Printer Support
+python-escpos==2.2.0
+pillow==10.3.0
+
+# Excel Export and Data Processing
+pandas==2.2.2
+openpyxl==3.1.2
+
+# Application Packaging
+pyinstaller==6.7.0
+
+# Optional: USB Printer Support (install if using USB printers)
+# pyusb==1.2.1
